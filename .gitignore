@@ -1,0 +1,6 @@
+.env
+data/platform.db
+eval/eval_log.jsonl
+__pycache__/
+*.pyc
+.venv/
